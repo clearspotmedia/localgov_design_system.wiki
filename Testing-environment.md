@@ -1,1 +1,1 @@
-I tested the configuration steps in this wiki using a this on a fresh local install of [LocalGov Microsites project](https://github.com/localgovdrupal/localgov_microsites_project).
+I tested the configuration steps in this wiki on a fresh local install of [LocalGov Microsites project](https://github.com/localgovdrupal/localgov_microsites_project).
