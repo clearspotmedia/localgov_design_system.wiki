@@ -1,0 +1,1 @@
+Follow the steps in this wiki to get started with the Design System Microsite.
