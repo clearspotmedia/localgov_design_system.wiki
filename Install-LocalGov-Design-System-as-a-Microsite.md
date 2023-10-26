@@ -1,1 +1,1 @@
-Follow the steps in this wiki to get started with the Design System Microsite.
+Follow the steps in this wiki to get started with the Design System Microsite module and theme.
