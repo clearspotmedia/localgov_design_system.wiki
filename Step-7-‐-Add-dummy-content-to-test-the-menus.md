@@ -18,7 +18,8 @@ Home > Your Microsite > Content > Add content
 
 Add new content choosing **Design and content guidelines** content type.  
 
-When creating the page, assign the parent link as **Design System Primary Menu** this step adds the page to the top level of the menu, as a parent page.
+When creating the page, assign the parent link as **Design System Primary Menu**.  
+This adds the page to the top level of the menu, as a parent page.
 
 Top level pages act a sections to hold multiple sub pages, in this example the parent is components.
 
