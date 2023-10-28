@@ -1,7 +1,7 @@
 The design system module and theme are configured to present 2 menus.
 
-• A primary menu across the top of the page.
-• A secondary menu in the left sidebar when viewing design system content type.
+* Primary menu across the top of the page.
+* Secondary menu in the left sidebar when viewing design system content type.
 
 To make the menus appear and understand what they display, you need to create some dummy content:
 
