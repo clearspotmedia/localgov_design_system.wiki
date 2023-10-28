@@ -7,6 +7,6 @@ You may need to create the 'custom' directory.
 
 Ensure the module folder is named: **cds_design_system**
 
-After placing the module in the correct location, run the commands found on the [module Github page](https://github.com/clearspotmedia/cds_design_system) from within your site root.
+After placing the module in the correct location, follow the installation steps found on the [module Github page](https://github.com/clearspotmedia/cds_design_system) from within your site root.
 
 This adds the prism assets required for the module, and activates the module.
