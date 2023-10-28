@@ -30,5 +30,5 @@ Go to Home > Your Microsite > Content > Add content
 
 Add new content choosing **Design and content guidelines** content type.  
 
-When creating the page, assign the parent link as Components i.e the parent page you created in the previous step.
+When creating the page, assign the parent link as Components i.e the parent page you already created.
 
