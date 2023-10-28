@@ -1,4 +1,4 @@
-Install the the module after the theme (Step 2), to ensure necessary block placements take effect.
+Install the the module after the theme (Step 1), to ensure necessary block placements take effect.
 
 [Design system module on GitHub](https://github.com/clearspotmedia/cds_design_system/)  
 
