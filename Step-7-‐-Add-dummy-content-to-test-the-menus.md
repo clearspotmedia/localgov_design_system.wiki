@@ -40,10 +40,10 @@ When creating the page, assign the parent link as Components i.e the parent page
 
 ![CSM-3](https://github.com/clearspotmedia/localgov_design_system/assets/2931552/2ab75b40-845d-485d-a833-5f37bf5ca5db)
 
-Menu front end desktop:
+Menu front end desktop:  
 ![CSM-4](https://github.com/clearspotmedia/localgov_design_system/assets/2931552/a5dc16d8-4ec6-4b14-8e06-f0b7fcc60909)
 
-Menu front end mobile:
+Menu front end mobile:  
 ![CSM-5](https://github.com/clearspotmedia/localgov_design_system/assets/2931552/540c9363-0607-49b7-9b5e-97398be5a95d)
 
 
