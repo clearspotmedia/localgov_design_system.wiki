@@ -4,13 +4,26 @@ As **Admin**:
 
 Structure  > Block layout  > Your Microsite
 
-Add a block in the **header region**, choose **Site Branding** block.  
+Add a block in the **header region**, choose **Site Branding** block:  
+
+![CSM-6](https://github.com/clearspotmedia/localgov_design_system/assets/2931552/e9862129-6598-473b-86d6-d7ed6901a032)
+
 
 * Check ‘Site logo’
 * Uncheck ‘Site name’
-* Choose ‘Site slogan’ if required 
+* Choose ‘Site slogan’ if required  
 
-At this stage you should see a LocalGov Drupal logo show up on the front end
+Branding elemen settings:  
+
+![CSM-5b](https://github.com/clearspotmedia/localgov_design_system/assets/2931552/2e1e7c73-9c6d-4ec1-a35f-34529c8b7e32)  
+
+
+![CSM-6](https://github.com/clearspotmedia/localgov_design_system/assets/2931552/6366a834-7d80-4189-8839-80159723295a)  
+
+At this stage you should see a LocalGov Drupal logo show up on the front end:  
+
+![CSM-7](https://github.com/clearspotmedia/localgov_design_system/assets/2931552/e0af5e1b-92ff-46d0-881b-ad33e3b0ba9b)
+
 
 
 ## Change the logo, site slogan and favicon
