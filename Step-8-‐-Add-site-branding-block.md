@@ -60,5 +60,6 @@ Home > Your Microsite > Site settings  > Site settings
 
 Add your slogan here if you want it to appear next to your logo. For example ‘Design System’.
 
+![CSM-9](https://github.com/clearspotmedia/localgov_design_system/assets/2931552/ec84618d-b045-4da9-a4c5-f1ad6b494266)
 
 
