@@ -29,6 +29,7 @@ At this stage you should see a LocalGov Drupal logo show up on the front end:
 
 ### Site logo
 
+
 As **Admin** use the Drupal fly out menu to locate:
 
 Manage  > Appearance  > Settings  > LocalGov Design System
@@ -36,6 +37,7 @@ Manage  > Appearance  > Settings  > LocalGov Design System
 * Uncheck Use the logo supplied by the theme
 * Upload your logo then save your configuration
 
+![CSM-8](https://github.com/clearspotmedia/localgov_design_system/assets/2931552/dc87e1ac-ff73-4be3-8818-272d9915e978)
 
 
 ### Site Favicon
