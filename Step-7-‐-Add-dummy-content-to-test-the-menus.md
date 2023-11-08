@@ -21,10 +21,11 @@ Add new content choosing **Design and content guidelines** content type.
 When creating the page, assign the parent link as **Design System Primary Menu**.  
 This adds the page to the top level of the menu, as a parent page.
 
-Top level pages act a sections to hold multiple sub pages, in this example the parent is components.
+Top level pages act a sections to hold multiple sub pages, in this example the parent is **components**:
 
 ![CSM-1](https://github.com/clearspotmedia/localgov_design_system/assets/2931552/4eb07a61-eadb-4ed9-992f-75edb0d95c9c)
 
+Parent page menu item front end:
 ![CSM-2](https://github.com/clearspotmedia/localgov_design_system/assets/2931552/42fd18ef-bbc4-4cd2-a7fb-783e3c9b4872)
 
 
